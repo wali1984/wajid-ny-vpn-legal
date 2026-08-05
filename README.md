@@ -1,3 +1,3 @@
-# Wajid NY VPN Legal
+# Personal VPN Legal
 
-Public privacy policy for the Wajid NY VPN mobile applications.
+Public privacy policy for the Personal VPN Android, iOS, and HarmonyOS applications.
